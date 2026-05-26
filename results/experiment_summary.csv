@@ -1,0 +1,17 @@
+,Value
+Dataset,sx-mathoverflow (SNAP)
+Nodes,24818
+Temporal Edges,506550
+Snapshots,79
+Train Snapshots,55
+Val Snapshots,8
+Test Snapshots,16
+Model Parameters,351490
+Best Epoch,14
+Best Val Rho,0.7626
+Test_Spearman ρ,0.8813
+Test_Kendall τ,0.8175
+Test_NDCG@10,0.9771
+Test_P@10,0.8
+Test_F1,0.8701
+Test_ROC-AUC,0.9877
